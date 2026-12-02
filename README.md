@@ -158,13 +158,13 @@ Building data-driven dashboards, reporting systems, and business intelligence so
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=MehtabAli7268&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MehtabAli7268&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+<img width="65%" src="https://streak-stats.demolab.com?user=MehtabAli7268&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -174,7 +174,7 @@ Building data-driven dashboards, reporting systems, and business intelligence so
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" />
+<img src="https://github-profile-trophy.vercel.app/?username=MehtabAli7268&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" />
 
 </div>
 
