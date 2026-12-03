@@ -134,25 +134,19 @@ I'm a passionate Full Stack Developer specializing in **.NET, Angular, and SQL S
 </table>
 
 ---
+🚀 Featured Projects
 
-## 📌 Featured Projects
+<div align="center">
 
-### 💰 FairShare
-A group expense management application designed to simplify expense tracking and settlements.
+<table> <tr> <td width="50%"> <h3 align="center">👟 Footzy – Retail Analytics</h3> <div align="center"> <a href="YOUR_REPOSITORY_LINK"> <img src="https://img.shields.io/badge/Project-Footzy-blue?style=for-the-badge" /> </a> <p> Retail analytics platform integrating POS sales, customer footfall, store performance and business intelligence. </p> <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/> <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/> </div> </td>
 
-**Technologies:** React Native, Expo, TypeScript, Firebase.
+<td width="50%"> <h3 align="center">💰 FairShare – Expense Management</h3> <div align="center"> <a href="YOUR_REPOSITORY_LINK"> <img src="https://img.shields.io/badge/Project-FairShare-green?style=for-the-badge" /> </a> <p> A collaborative expense-sharing application for managing group expenses, settlements and spending insights. </p> <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/> </div> </td> </tr>
 
-### 🏢 Enterprise Applications
-Developing business applications with scalable backend architecture and dynamic frontend interfaces.
+<tr> <td width="50%"> <h3 align="center">🔌 Shopify Integration</h3> <div align="center"> <a href="YOUR_REPOSITORY_LINK"> <img src="https://img.shields.io/badge/Project-Shopify_Integration-96BF48?style=for-the-badge" /> </a> <p> Multi-store Shopify integration for synchronizing products, orders, locations and sales data with a retail analytics platform. </p> <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white"/> <img src="https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white"/> </div> </td>
 
-**Technologies:** ASP.NET Core, C#, Angular, SQL Server, Entity Framework Core.
+<td width="50%"> <h3 align="center">📊 Business Intelligence Dashboard</h3> <div align="center"> <a href="YOUR_REPOSITORY_LINK"> <img src="https://img.shields.io/badge/Project-Analytics-purple?style=for-the-badge" /> </a> <p> Interactive business dashboards featuring sales KPIs, target achievements, product performance and store-level analytics. </p> <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/> <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/> </div> </td> </tr> </table>
 
-### 📊 Business Analytics & Dashboards
-Building data-driven dashboards, reporting systems, and business intelligence solutions.
-
-**Technologies:** .NET Web API, Angular, SQL Server, SignalR.
-
----
+</div>
 
 ## 📊 GitHub Statistics
 
