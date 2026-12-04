@@ -1,13 +1,32 @@
+
 <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0F2027&height=200&section=header&text=Mehtab%20Ali&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20-%20.NET%20and%20Angular%20Engineer&descSize=18&descAlignY=60&animation=fadeIn" width="100%">
 
-# 👋 Hey, I'm Mehtab Ali
 
-### Full Stack Developer | .NET & Angular Engineer
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=3498DB&center=true&vCenter=true&width=700&lines=Full+Stack+Software+Developer;ASP.NET+Core+%7C+Angular+%7C+SQL+Server;Clean+Architecture+Enthusiast;Building+Scalable+Enterprise+Applications;Turning+Ideas+Into+Software" />
 
 <br/>
 
+<h3>👨‍💻 Building Digital Experiences Through Code</h3>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&height=50&lines=ASP.NET+Core+%7C+Angular+%7C+SQL+Server;Designing+Scalable+Enterprise+Applications;Clean+Architecture+%7C+SOLID+%7C+CQRS;Building+Modern+APIs+%26+Interactive+Dashboards;Turning+Ideas+Into+Reliable+Software" />
+
+<br/><br/>
+
+<a href="https://github.com/MehtabAli7268">
+<img src="https://komarev.com/ghpvc/?username=MehtabAli7268&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" />
+</a>
+&nbsp;
+<a href="https://github.com/MehtabAli7268?tab=followers">
+<img src="https://img.shields.io/github/followers/MehtabAli7268?label=FOLLOWERS&style=for-the-badge&color=blue&logo=github" />
+</a>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,sqlserver,firebase,git" />
+
+<br/><br/>
+
+<b>⚡ Clean Code   •   Scalable Systems   •   Continuous Learning</b>
 
 
 </div>
