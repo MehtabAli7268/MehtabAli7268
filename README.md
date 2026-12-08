@@ -200,6 +200,27 @@ I'm a passionate Full Stack Developer specializing in **.NET, Angular, and SQL S
     <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/>
   </div>
 </td>
+<tr>
+  <td width="50%">
+    <h3 align="center">🔗 Microsoft Dynamics 365 Integration</h3>
+    <div align="center">
+      <a href="YOUR_REPOSITORY_LINK">
+        <img src="https://img.shields.io/badge/Project-Dynamics_365-0078D4?style=for-the-badge" />
+      </a>
+      <p>
+        Enterprise integration solution connecting business applications
+        with Microsoft Dynamics 365 through API-based communication,
+        data synchronization and backend integration services.
+      </p>
+      <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+      <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Dynamics_365-0078D4?style=flat-square&logo=microsoftdynamics365&logoColor=white"/>
+      <img src="https://img.shields.io/badge/REST_API-009688?style=flat-square"/>
+    </div>
+  </td>
+  <td width="50%">
+  </td>
+</tr>
 
 
 </table>
