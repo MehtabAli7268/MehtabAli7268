@@ -162,8 +162,47 @@ I'm a passionate Full Stack Developer specializing in **.NET, Angular, and SQL S
 <td width="50%"> <h3 align="center">💰 FairShare – Expense Management</h3> <div align="center"> <a href="YOUR_REPOSITORY_LINK"> <img src="https://img.shields.io/badge/Project-FairShare-green?style=for-the-badge" /> </a> <p> A collaborative expense-sharing application for managing group expenses, settlements and spending insights. </p> <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/> </div> </td> </tr>
 
 <tr> <td width="50%"> <h3 align="center">🔌 Shopify Integration</h3> <div align="center"> <a href="YOUR_REPOSITORY_LINK"> <img src="https://img.shields.io/badge/Project-Shopify_Integration-96BF48?style=for-the-badge" /> </a> <p> Multi-store Shopify integration for synchronizing products, orders, locations and sales data with a retail analytics platform. </p> <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white"/> <img src="https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white"/> </div> </td>
+  
 
-<td width="50%"> <h3 align="center">📊 Business Intelligence Dashboard</h3> <div align="center"> <a href="YOUR_REPOSITORY_LINK"> <img src="https://img.shields.io/badge/Project-Analytics-purple?style=for-the-badge" /> </a> <p> Interactive business dashboards featuring sales KPIs, target achievements, product performance and store-level analytics. </p> <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/> <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/> </div> </td> </tr> </table>
+
+<td width="50%"> <h3 align="center">📊 Business Intelligence Dashboard</h3> <div align="center"> <a href="YOUR_REPOSITORY_LINK"> <img src="https://img.shields.io/badge/Project-Analytics-purple?style=for-the-badge" /> </a> <p> Interactive business dashboards featuring sales KPIs, target achievements, product performance and store-level analytics. </p> <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/> <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white"/> <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/> </div> </td> </tr> 
+<td width="50%">
+  <h3 align="center">🤝 Naiki – Social Welfare Platform</h3>
+  <div align="center">
+    <a href="YOUR_REPOSITORY_LINK">
+      <img src="https://img.shields.io/badge/Project-Naiki-orange?style=for-the-badge" />
+    </a>
+    <p>
+      A social welfare platform connecting donors with individuals in need
+      through assistance requests, donor verification, recipient management
+      and transparent donation workflows.
+    </p>
+    <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+    <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white"/>
+    <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
+    <img src="https://img.shields.io/badge/REST_API-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+  </div>
+</td>
+<td width="50%">
+  <h3 align="center">📦 ProcPulse – Procurement Management</h3>
+  <div align="center">
+    <a href="YOUR_REPOSITORY_LINK">
+      <img src="https://img.shields.io/badge/Project-ProcPulse-orange?style=for-the-badge" />
+    </a>
+    <p>
+      Enterprise procurement management platform designed to streamline
+      purchase requisitions, supplier management, approval workflows
+      and purchase order processing.
+    </p>
+    <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+    <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white"/>
+    <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/>
+  </div>
+</td>
+
+
+</table>
 
 </div>
 
