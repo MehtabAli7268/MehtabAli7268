@@ -218,8 +218,24 @@ I'm a passionate Full Stack Developer specializing in **.NET, Angular, and SQL S
       <img src="https://img.shields.io/badge/REST_API-009688?style=flat-square"/>
     </div>
   </td>
-  <td width="50%">
-  </td>
+<td width="50%">
+  <h3 align="center">🚘 Car Dealer Management System</h3>
+  <div align="center">
+    <a href="YOUR_REPOSITORY_LINK">
+      <img src="https://img.shields.io/badge/Project-Car_Dealer-blue?style=for-the-badge" />
+    </a>
+    <p>
+      Dealership management platform for the UK automotive market,
+      with vehicle stock management, make and model catalogues,
+      ownership history, MOT records and secure document management.
+    </p>
+    <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Blade-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
+    <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
+  </div>
+</td>
+  
 </tr>
 
 
